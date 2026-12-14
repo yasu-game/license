@@ -2,7 +2,7 @@
   "yy": "2026",
   "hakgi": "2",
   "available": true,
-  "expire": "2027.02.28",
+  "expire": "2029.02.28",
   "stealth": true,
   "auto_logout": 5,
   "refresh_version": "25101301",
@@ -24,6 +24,6 @@
   "upgrade_policy": {
     "force_upgrade_below": "0.1.0",
     "recommended_upgrade_above": "0.1.0",
-    "maintenance_end": "2027.02.28"
+    "maintenance_end": "2029.02.28"
   }
 }
